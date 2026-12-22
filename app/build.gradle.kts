@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace = "com.yusufulgen.filmlist"
-    compileSdk = 35
+    compileSdk = 36
 
     val localProperties = Properties()
     val localPropertiesFile = rootProject.file("local.properties")
@@ -24,9 +24,9 @@ android {
     defaultConfig {
         applicationId = "com.yusufulgen.filmlist"
         minSdk = 24
-        targetSdk = 35
-        versionCode = 7
-        versionName = "1.6"
+        targetSdk = 36
+        versionCode = 8
+        versionName = "1.7"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

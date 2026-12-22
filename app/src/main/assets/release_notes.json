@@ -1,8 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "notes": [
-    "1) Google Play politika uyumluluğu için galeri izinleri kaldırıldı.",
-    "2) Uygulama performansı ve stabilitesi artırıldı."
+    "1) Android 16 uyumluluğu sağlandı."
   ]
 }
